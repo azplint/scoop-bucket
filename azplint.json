@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/azplint/azplint/releases/download/v0.1.1/azplint_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/azplint/azplint/releases/download/v0.2.0/azplint_0.2.0_windows_amd64.zip",
             "bin": [
                 "azplint.exe"
             ],
-            "hash": "c14b36bfb8c9a13edbc64feff4bd026a96bd76a44c795d3c24ad83d35511c6c2"
+            "hash": "8c74d139d6b14b6347127bfbfd0a1872d7892ae9d723d017cd2790f0efd2b46a"
         },
         "arm64": {
-            "url": "https://github.com/azplint/azplint/releases/download/v0.1.1/azplint_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/azplint/azplint/releases/download/v0.2.0/azplint_0.2.0_windows_arm64.zip",
             "bin": [
                 "azplint.exe"
             ],
-            "hash": "6683ee95b0b3cbb3ec316da6251ff98f75f0a9f29b888f0aa556d9da7a198e25"
+            "hash": "fd26fd726d53112ffa7b96a8b3fefa5d06998f12e1d5b4b4f5e6feb34b3b5fa5"
         }
     },
     "homepage": "https://github.com/azplint/azplint",
